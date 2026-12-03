@@ -1,0 +1,15 @@
+{{ define "main" }}
+<main class="academic-home">
+  {{ with site.GetPage "/home" }}
+    {{ range where (.Resources.ByType "page") ".Params.active" "ne" false }}
+      {{ $id := replace .File.ContentBaseName "index" (path.Base .File.Dir) }}
+      {{ $widget := .Params.widget | default "blank" }}
+      <section id="{{ $id }}" class="academic-section wg-{{ $widget }}"{{ if or .Title (eq $widget "home_profile") }} aria-labelledby="{{ $id }}-heading"{{ end }}>
+        {{ with .Title }}<h2 id="{{ $id }}-heading">{{ . | markdownify | emojify }}</h2>{{ end }}
+        {{ with .Params.subtitle }}<p>{{ . | markdownify | emojify }}</p>{{ end }}
+        {{ partial (printf "widgets/%s.html" $widget) (dict "root" $ "page" . "hash_id" $id) }}
+      </section>
+    {{ end }}
+  {{ end }}
+</main>
+{{ end }}

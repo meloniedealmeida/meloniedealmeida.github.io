@@ -1,0 +1,27 @@
+{{ $author_path := printf "/authors/%s" .page.Params.author }}
+{{ with site.GetPage $author_path }}
+  <div class="home-profile">
+    {{ with (.Resources.ByType "image").GetMatch "*avatar*" }}
+      {{ $portrait := .Fill "256x256 Center" }}
+      <img src="{{ $portrait.RelPermalink }}" alt="" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}">
+    {{ end }}
+    <div>
+      <h1 id="{{ $.hash_id }}-heading">{{ .Title }}</h1>
+      <p class="home-affiliation">
+        {{ with .Params.role }}<span>{{ . | markdownify | emojify }}</span>{{ end }}
+        {{ range .Params.organizations }}
+          <span>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</span>
+        {{ end }}
+      </p>
+      <ul class="home-profile-links">
+        {{ range .Params.social }}
+          {{ $link := partial "functions/get_social_link" . }}
+          <li><a href="{{ $link.link | safeURL }}" {{ $link.target | safeHTMLAttr }}>{{ $link.aria_label }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+  <div class="home-bio">{{ .Content }}</div>
+{{ else }}
+  {{ errorf "Homepage profile could not find the author page at %s" $author_path }}
+{{ end }}

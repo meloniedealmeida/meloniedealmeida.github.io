@@ -1,7 +1,6 @@
 ---
-# An instance of the About widget.
-# Documentation: https://wowchemy.com/docs/page-builder/
-widget: about
+# Profile and biography at the top of the homepage.
+widget: home_profile
 
 # Activate this widget? true/false
 active: true

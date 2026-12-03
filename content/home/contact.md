@@ -20,5 +20,5 @@ content:
   email: m.de-almeida.1@research.gla.ac.uk
 
 design:
-  columns: '2'
+  columns: '1'
 ---

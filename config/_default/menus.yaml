@@ -5,21 +5,18 @@
 
 main:
   - name: Home
-    url: '/index.html'
+    url: '/#about'
     weight: 10
   - name: News
-    url: '#news'
+    url: '/#news'
     weight: 20
   - name: Publications
-    url: '#publications'
+    url: '/#publications'
     weight: 40
   - name: Contact
-    url: '#contact'
+    url: '/#contact'
     weight: 50
   
   # - name: CV
   #   url: files/resume/resume-melonie.pdf
   #   weight: 50
-
-
-  
