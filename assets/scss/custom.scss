@@ -117,6 +117,9 @@ h2, h3 {
   --home-rule: #dbe1e7;
   --home-muted: #53606e;
   --home-link: #005eb8;
+  min-height: 100vh;
+  margin-top: 0;
+  overflow-x: clip;
 
   &.dark {
     --home-rule: #39434e;
@@ -127,26 +130,24 @@ h2, h3 {
   .academic-home,
   #navbar-main > .container-xl,
   .page-footer > .container {
-    max-width: 780px;
+    max-width: 1120px;
     padding-inline: clamp(18px, 4vw, 30px);
   }
 
+  .page-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
   #navbar-main {
+    height: auto;
     padding-inline: 0;
-    font-size: 14px;
     border-bottom: 1px solid var(--home-rule);
     box-shadow: none;
 
-    .navbar-brand {
-      font-size: 1.2em;
-    }
-
     .nav-link {
       margin-block: 0;
-    }
-
-    .main-menu-item .nav-link {
-      color: var(--home-muted);
     }
   }
 
@@ -155,11 +156,10 @@ h2, h3 {
   }
 }
 
-.academic-home {
-  width: 100%;
-  margin-inline: auto;
+.academic-home,
+.home-profile {
   font-size: medium;
-  line-height: 1.6;
+  line-height: 1.55;
 
   a {
     color: var(--home-link);
@@ -169,6 +169,11 @@ h2, h3 {
     outline: 2px solid var(--home-link);
     outline-offset: 3px;
   }
+}
+
+.academic-home {
+  width: 100%;
+  margin-inline: auto;
 
   h2 {
     margin: 0 0 0.6em;
@@ -179,12 +184,8 @@ h2, h3 {
 }
 
 .academic-section {
-  padding-block: 24px;
+  padding-block: 18px;
   border-bottom: 1px solid var(--home-rule);
-
-  &:first-child {
-    padding-top: clamp(28px, 5vw, 44px);
-  }
 
   > .col-12 {
     padding-inline: 0;
@@ -193,20 +194,22 @@ h2, h3 {
 
 .home-profile {
   display: flex;
+  flex: 1;
   align-items: center;
-  gap: clamp(14px, 3vw, 26px);
-  margin-bottom: 24px;
+  gap: clamp(12px, 2vw, 20px);
+  min-width: 0;
+  padding-block: clamp(10px, 1.5vw, 16px);
 
   img {
     flex: none;
-    width: clamp(72px, 16vw, 118px);
+    width: clamp(56px, 17vw, 96px);
     height: auto;
     border-radius: 50%;
   }
 
   h1 {
     margin: 0;
-    font-size: clamp(1.5em, 4vw, 2.25em);
+    font-size: clamp(1.5em, 4vw, 2em);
     font-weight: 700;
     line-height: 1.12;
     letter-spacing: -0.035em;
@@ -247,10 +250,10 @@ h2, h3 {
 
 .home-news-item {
   display: grid;
-  grid-template-columns: 7em minmax(0, 1fr);
-  gap: 0.75em;
+  grid-template-columns: 6em minmax(0, 1fr);
+  gap: 0.5em;
   align-items: baseline;
-  padding-block: 8px;
+  padding-block: 7px;
 
   & + & {
     border-top: 1px solid var(--home-rule);

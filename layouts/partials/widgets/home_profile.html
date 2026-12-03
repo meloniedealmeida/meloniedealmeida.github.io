@@ -1,12 +1,13 @@
 {{ $author_path := printf "/authors/%s" .page.Params.author }}
 {{ with site.GetPage $author_path }}
+  {{ if $.in_header }}
   <div class="home-profile">
     {{ with (.Resources.ByType "image").GetMatch "*avatar*" }}
       {{ $portrait := .Fill "256x256 Center" }}
       <img src="{{ $portrait.RelPermalink }}" alt="" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}">
     {{ end }}
     <div>
-      <h1 id="{{ $.hash_id }}-heading">{{ .Title }}</h1>
+      <h1>{{ .Title }}</h1>
       <p class="home-affiliation">
         {{ with .Params.role }}<span>{{ . | markdownify | emojify }}</span>{{ end }}
         {{ range .Params.organizations }}
@@ -21,7 +22,9 @@
       </ul>
     </div>
   </div>
+  {{ else }}
   <div class="home-bio">{{ .Content }}</div>
+  {{ end }}
 {{ else }}
   {{ errorf "Homepage profile could not find the author page at %s" $author_path }}
 {{ end }}

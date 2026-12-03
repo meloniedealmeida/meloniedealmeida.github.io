@@ -31,4 +31,5 @@ content:
   order: desc
 design:
   columns: '1'
+  link_title: false
 ---
