@@ -13,6 +13,7 @@ publication_types:
   - "2"
 
 featured: true
+video_preview_url: "https://meloniedealmeida.github.io/NePF_page/static/videos/output_lunar.mp4"
 
 links:
   - icon_pack: ai

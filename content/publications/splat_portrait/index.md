@@ -13,6 +13,7 @@ publication_types:
   - "2"
 
 featured: true
+video_preview_url: "https://daniela997.github.io/assets/img/publication_preview/splat.gif"
 
 links:
   - icon_pack: ai

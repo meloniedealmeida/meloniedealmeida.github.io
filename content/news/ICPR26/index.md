@@ -6,7 +6,7 @@ slides: example
 # summary: 
 # tags:
 # - Outreach
-title: Presented a Paper (Oral) at ICPR 2026 Main Conference & PAVER Workshop
+title: "Oral paper presentation at ICPR 2026 and the PAVER Workshop — Lyon, France"
 # links:
   # - icon_pack: fas
   #   icon: scroll

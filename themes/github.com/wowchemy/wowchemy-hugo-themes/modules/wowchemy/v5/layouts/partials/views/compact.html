@@ -1,4 +1,10 @@
 {{ $item := .item }}
+{{ $images := $item.Resources.ByType "image" }}
+{{ $animated_thumbnail := $images.GetMatch "video-thumbnail.gif" }}
+{{ $still_thumbnail := $images.GetMatch "video-thumbnail.webp" }}
+{{ $video_thumbnail := or $animated_thumbnail $still_thumbnail }}
+{{ $video_url := $item.Params.video_preview_url }}
+{{ $has_video_thumbnail := and $video_thumbnail $video_url }}
 
 {{/* Dynamic view adjusts to content type. */}}
 {{ $show_authors_only := false }}{{/* Show authors only or full metadata? */}}
@@ -28,7 +34,7 @@
   {{ $summary = $item.Summary }}
 {{ end }}
 
-<div class="media stream-item view-compact">
+<div class="media stream-item view-compact{{ if $has_video_thumbnail }} has-video-thumbnail{{ end }}">
   <div class="media-body">
 
     {{ if eq .page.Params.design.link_title false }}
@@ -77,8 +83,20 @@
     {{ end }}
 
   </div>
+  {{ if $has_video_thumbnail }}
+  <a class="publication-video-thumbnail" href="{{ $video_url }}" target="_blank" rel="noopener"
+     aria-label="Open video preview for {{ $item.Title }}">
+    <picture>
+      {{ if and $animated_thumbnail $still_thumbnail }}
+      <source media="(prefers-reduced-motion: reduce)" srcset="{{ $still_thumbnail.RelPermalink }}">
+      {{ end }}
+      <img src="{{ $video_thumbnail.RelPermalink }}" width="{{ $video_thumbnail.Width }}" height="{{ $video_thumbnail.Height }}"
+           alt="" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  {{ else }}
   <div class="ml-3">
-    {{ $resource := ($item.Resources.ByType "image").GetMatch "*featured*" }}
+    {{ $resource := $images.GetMatch "*featured*" }}
     {{ with $resource }}
     {{ $image := .Resize "150x webp" }}
     <a href="{{$link}}" {{ $target | safeHTMLAttr }}>
@@ -87,4 +105,5 @@
     </a>
     {{end}}
   </div>
+  {{ end }}
 </div>

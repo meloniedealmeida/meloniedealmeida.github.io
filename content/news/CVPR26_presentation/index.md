@@ -6,7 +6,7 @@ slides: example
 # summary: 
 # tags:
 # - Outreach
-title: Presented our paper at CVPR Workshops 2026 - AI4Space.
+title: "Paper presentation at the AI4Space Workshop (CVPR 2026) — Denver, Colorado"
 # links:
   # - icon_pack: fas
   #   icon: scroll

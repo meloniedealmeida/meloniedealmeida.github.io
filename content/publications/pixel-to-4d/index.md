@@ -13,6 +13,7 @@ publication_types:
   - "2"
 
 featured: true
+video_preview_url: "https://meloniedealmeida.github.io/Pixel-to-4D-Website/static/videos/output.mp4"
 
 links:
   - icon_pack: ai

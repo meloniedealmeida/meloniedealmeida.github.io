@@ -12,6 +12,7 @@ publication_types:
   - "2"
 
 featured: true
+video_preview_url: "https://anciukevicius.com/seconds/neurips-supp/videos/mvimgnet-gen-ours-video/0000603a_00.mp4"
 
 links:
   - icon_pack: ai

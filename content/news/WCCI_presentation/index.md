@@ -6,7 +6,7 @@ slides: example
 # summary: 
 # tags:
 # - Outreach
-title: Presented Our Paper (Oral) at IJCNN 2026, Part of WCCI 2026
+title: "Oral paper presentation at IJCNN (WCCI 2026) — Online"
 # links:
   # - icon_pack: fas
   #   icon: scroll
