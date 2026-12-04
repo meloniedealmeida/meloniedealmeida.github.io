@@ -85,11 +85,11 @@ highlight_name: true # Highlight the author in author lists? (true/false)
 
 ## About me
 
-I’m a PhD student in Computing Science at the University of Glasgow, supervised by [Dr Paul Henderson](https://www.pmh47.net/) and [Dr John Williamson](https://www.gla.ac.uk/schools/computing/staff/johnwilliamson/). I develop probabilistic methods for 3D and 4D reconstruction from limited observations. My research combines uncertainty modelling with physical priors to recover the shape and motion of scenes, with applications in space science and autonomous driving. I’m part of the [Computer Vision and Autonomous Systems](https://www.gla.ac.uk/schools/computing/research/researchsections/ida-section/computervisionandautonomoussystems/) group in the [Information, Data and Analysis](https://www.gla.ac.uk/schools/computing/research/researchsections/ida-section/) section.
+I’m a PhD student in Computing Science at the University of Glasgow, supervised by [Dr Paul Henderson](https://www.pmh47.net/) and [Dr John Williamson](https://www.gla.ac.uk/schools/computing/staff/johnwilliamson/). I research probabilistic methods for 3D and 4D reconstruction from limited observations, combining uncertainty modelling with physical priors to recover scene geometry and motion, primarily for space science applications. I’m part of the [Computer Vision and Autonomous Systems](https://www.gla.ac.uk/schools/computing/research/researchsections/ida-section/computervisionandautonomoussystems/) group in the [Information, Data and Analysis](https://www.gla.ac.uk/schools/computing/research/researchsections/ida-section/) section.
 
-<!-- #### Previous Experience 
+I previously worked as a machine learning engineer at [H2O.ai](https://h2o.ai/) and as a research intern at Nanyang Technological University (NTU) in Singapore.
 
-Previously, I worked as a Machine Learning Engineer at [H2O.ai](https://h2o.ai/) and as a Machine Learning Research Intern at Nanyang Technological University (NTU). I hold an MSc in Data Science from the University of Glasgow and a BSc in Computer Science and Engineering from the University of Moratuwa. -->
+<!-- I hold a BSc in Computer Science and Engineering from the University of Moratuwa. -->
 
 <!-- <a href="https://github.com/meloniedealmeida" target="_blank" style="float: right">
   <img src="https://raw.githubusercontent.com/simongravelle/simongravelle.github.io/refs/heads/main/static/img/water-in-polymer.png" alt="Water in polymer - molecular dynamics" width="200">
