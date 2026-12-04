@@ -7,6 +7,7 @@ slides: example
 # tags:
 # - Outreach
 title: "Paper presentation at the AI4Space Workshop (CVPR 2026) — Denver, Colorado"
+publication_page: "/publications/nepf"
 # links:
   # - icon_pack: fas
   #   icon: scroll

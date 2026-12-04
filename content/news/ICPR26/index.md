@@ -7,6 +7,7 @@ slides: example
 # tags:
 # - Outreach
 title: "Oral paper presentation at ICPR 2026 and the PAVER Workshop — Lyon, France"
+publication_page: "/publications/pixel-to-4d"
 # links:
   # - icon_pack: fas
   #   icon: scroll

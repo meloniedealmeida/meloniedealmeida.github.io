@@ -16,6 +16,9 @@ featured: true
 video_preview_url: "https://meloniedealmeida.github.io/NePF_page/static/videos/output_lunar.mp4"
 
 links:
+  - name: Paper
+    url: "https://openaccess.thecvf.com/content/CVPR2026W/AI4Space/html/de_Almeida_Neural_3D_Reconstruction_of_Planetary_Surfaces_from_Descent-Phase_Wide-Angle_Imagery_CVPRW_2026_paper.html"
+
   - icon_pack: ai
     icon: Arxiv
     name: ArXiv

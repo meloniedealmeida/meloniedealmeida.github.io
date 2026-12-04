@@ -16,6 +16,9 @@ featured: true
 video_preview_url: "https://meloniedealmeida.github.io/Pixel-to-4D-Website/static/videos/output.mp4"
 
 links:
+  - name: Paper
+    url: "https://link.springer.com/chapter/10.1007/978-3-032-31654-7_26"
+
   - icon_pack: ai
     icon: Arxiv
     name: ArXiv

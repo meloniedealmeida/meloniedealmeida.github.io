@@ -7,6 +7,7 @@ slides: example
 # tags:
 # - Outreach
 title: "Oral paper presentation at IJCNN (WCCI 2026) — Online"
+publication_page: "/publications/gs"
 # links:
   # - icon_pack: fas
   #   icon: scroll

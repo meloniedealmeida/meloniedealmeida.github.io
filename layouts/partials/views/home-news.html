@@ -4,7 +4,18 @@
     <time datetime="{{ $item.Date.Format "2006-01-02" }}">{{ $item.Date | time.Format site.Params.locale.date_format }}</time>
   {{ end }}
   <div>
-    <h3>{{ $item.Title }}</h3>
+    {{ $title := $item.Title }}
+    {{ with $item.Params.publication_page }}
+      {{ with site.GetPage . }}
+        {{ with where (.Params.links | default slice) "name" "Paper" }}
+          {{ with (index . 0).url }}
+            {{ $paperLink := printf "[${1}](<%s>)" . }}
+            {{ $title = replaceRE `(?i)\b(paper)\b` $paperLink $title 1 | markdownify }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    <h3>{{ $title }}</h3>
     {{ with $item.Summary }}<div>{{ . }}</div>{{ end }}
     {{ if partial "functions/has_attachments" $item }}
       {{ $links := partial "page_links" (dict "page" $item "is_list" 1) }}
