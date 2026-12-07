@@ -5,11 +5,17 @@
   {{ end }}
   <div>
     {{ $title := $item.Title }}
-    {{ with $item.Params.publication_page }}
-      {{ with site.GetPage . }}
-        {{ $paperLink := printf "[${1}](#publication-%s)" .File.ContentBaseName }}
-        {{ $title = replaceRE `(?i)\b(paper)\b` $paperLink $title 1 | markdownify }}
+    {{ $paperURL := $item.Params.external_link }}
+    {{ if not $paperURL }}
+      {{ with $item.Params.publication_page }}
+        {{ with site.GetPage . }}
+          {{ $paperURL = printf "#publication-%s" .File.ContentBaseName }}
+        {{ end }}
       {{ end }}
+    {{ end }}
+    {{ with $paperURL }}
+      {{ $paperLink := printf "[${1}](<%s>)" . }}
+      {{ $title = replaceRE `(?i)\b(paper)\b` $paperLink $title 1 | markdownify }}
     {{ end }}
     <h3>{{ $title }}</h3>
     {{ with $item.Summary }}<div>{{ . }}</div>{{ end }}

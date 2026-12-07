@@ -1,6 +1,6 @@
 ---
 title: "Uncertainty-aware Neural Planetary Reconstruction using Descent-phase Imagery"
-publishDate: 2026-03-24
+publishDate: 2026-12-07
 
 authors:
   - Melonie de Almeida
