@@ -9,7 +9,9 @@
     {{ if not $paperURL }}
       {{ with $item.Params.publication_page }}
         {{ with site.GetPage . }}
-          {{ $paperURL = printf "#publication-%s" .File.ContentBaseName }}
+          {{ range first 1 (where (.Params.links | default slice) "name" "Project Page") }}
+            {{ $paperURL = .url }}
+          {{ end }}
         {{ end }}
       {{ end }}
     {{ end }}
