@@ -34,7 +34,7 @@
   {{ $summary = $item.Summary }}
 {{ end }}
 
-<div class="media stream-item view-compact{{ if $has_video_thumbnail }} has-video-thumbnail{{ end }}">
+<div class="media stream-item view-compact{{ if $has_video_thumbnail }} has-video-thumbnail{{ end }}"{{ if and (eq $item.Section "publications") $item.File }} id="publication-{{ $item.File.ContentBaseName }}"{{ end }}>
   <div class="media-body">
 
     {{ if eq .page.Params.design.link_title false }}

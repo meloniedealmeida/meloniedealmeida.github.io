@@ -297,6 +297,7 @@ h2, h3 {
 .academic-home #publications .stream-item {
   padding-block: 12px;
   margin-bottom: 0;
+  scroll-margin-top: 5rem;
 
   & + .stream-item {
     border-top: 1px solid var(--home-rule);
